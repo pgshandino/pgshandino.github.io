@@ -8,7 +8,7 @@ Gershinen Shanding ("Shanding") holds a BSc in Computer Science (University of J
 
 - [About](https://pgshandino.github.io/about.html): Background, professional focus, current roles, and CPN membership.
 - [Projects](https://pgshandino.github.io/projects.html): Case studies including AREAI (a GERANDCO Technology retrieval-augmented generation product), Vetaly (a veterinary digital health platform), OneAgent (a Nigerian personal income tax filing and advisory platform built on FIRS tax rules), a Claude-powered crypto trading decision engine, a customer churn predictive model, and a large-scale async web scraper.
-- [Blog](https://pgshandino.github.io/blogs.html): Technical writing on applied AI, agentic system design, data quality, and imbalanced datasets, published on Medium (@pgshanding) and in CodeX, Python in Plain English, and Data Science Collective. Also links the Nigeria Property Market Brief, a free data report.
+- [Blog](https://pgshandino.github.io/blogs.html): Technical writing on applied AI, agentic system design, data quality, and imbalanced datasets, published on Medium (@pgshanding) and in CodeX, Python in Plain English, and Data Science Collective. Also links two free data reports: the Nigeria Property Market Brief and the Nigeria Jobs Market Brief.
 - [Testimonials](https://pgshandino.github.io/testimonials.html): Feedback from collaborators.
 
 ## Projects
@@ -18,6 +18,11 @@ Gershinen Shanding ("Shanding") holds a BSc in Computer Science (University of J
 - ElectionHub (https://www.electionhub.live/): A real-time election monitoring and field-reporting platform for Nigeria's 2027 elections, with an offline-capable PWA for field agents, anomaly detection, and live coordinator dashboards. Pre-launch.
 - OneAgent: A full-stack Nigerian personal income tax (PIT) filing and financial advisory web app implementing FIRS graduated tax bands, built in React.
 - Candleweb crypto trading engine: A Claude-powered crypto trading decision engine with a custom library of 439 technical indicators across 13 families, orchestrated with Agno and served via FastAPI.
+
+## Reports
+
+- Nigeria Property Market Brief (https://pgshandino.github.io/reports/nigeria-property-market-brief.html): Pricing by state, demand vs. supply, the affordability gap, market speed, and diaspora interest, from Nigeria Property Centre data (October 2026). PDF available for download. Free to read, no signup required.
+- Nigeria Jobs Market Brief (https://pgshandino.github.io/reports/nigeria-jobs-market-brief.html): Where hiring happens, what employers ask for, and how much they say they pay, from 5,792 vacancies advertised on MyJobMag between 14 August and 4 November 2026. PDF available for download. Free to read, no signup required.
 
 ## Working with AI
 
