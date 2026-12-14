@@ -8,7 +8,7 @@ Gershinen Shanding ("Shanding") holds a BSc in Computer Science (University of J
 
 - [About](https://pgshandino.github.io/about.html): Background, professional focus, current roles, and CPN membership.
 - [Projects](https://pgshandino.github.io/projects.html): Case studies including AREAI (a GERANDCO Technology retrieval-augmented generation product), Vetaly (a veterinary digital health platform), OneAgent (a Nigerian personal income tax filing and advisory platform built on FIRS tax rules), a Claude-powered crypto trading decision engine, a customer churn predictive model, and a large-scale async web scraper.
-- [Blog](https://pgshandino.github.io/blogs.html): Technical writing on applied AI, agentic system design, data quality, and imbalanced datasets, published on Medium (@pgshanding) and in CodeX, Python in Plain English, and Data Science Collective. Also links two free data reports: the Nigeria Property Market Brief and the Nigeria Jobs Market Brief.
+- [Blog](https://pgshandino.github.io/blogs.html): Technical writing on applied AI, agentic system design, data quality, and imbalanced datasets, published on Medium (@pgshanding) and in CodeX, Python in Plain English, and Data Science Collective. Also links three free market reports: the Nigeria Property Market Brief, the latest November 2026 Jobs Market Brief, and the earlier August–November 2026 Jobs Market Brief.
 - [Testimonials](https://pgshandino.github.io/testimonials.html): Feedback from collaborators.
 
 ## Projects
@@ -21,8 +21,9 @@ Gershinen Shanding ("Shanding") holds a BSc in Computer Science (University of J
 
 ## Reports
 
+- Latest: Nigeria Jobs Market Brief, November 2026 (https://pgshandino.github.io/reports/nigeria-jobs-market-brief-nov.html): Analysis of 10,965 vacancies advertised on MyJobMag from 2 to 30 November 2026, including a university hiring wave. [Download the PDF](https://pgshandino.github.io/assets/files/Nigeria-Jobs-Market-Brief-November.pdf). Free to read, no signup required.
 - Nigeria Property Market Brief (https://pgshandino.github.io/reports/nigeria-property-market-brief.html): Pricing by state, demand vs. supply, the affordability gap, market speed, and diaspora interest, from Nigeria Property Centre data (October 2026). PDF available for download. Free to read, no signup required.
-- Nigeria Jobs Market Brief (https://pgshandino.github.io/reports/nigeria-jobs-market-brief.html): Where hiring happens, what employers ask for, and how much they say they pay, from 5,792 vacancies advertised on MyJobMag between 14 August and 4 November 2026. PDF available for download. Free to read, no signup required.
+- Earlier Nigeria Jobs Market Brief (https://pgshandino.github.io/reports/nigeria-jobs-market-brief.html): Where hiring happens, what employers ask for, and how much they say they pay, from 5,792 vacancies advertised on MyJobMag between 14 August and 4 November 2026. PDF available for download. Free to read, no signup required.
 
 ## Working with AI
 
